@@ -3,7 +3,7 @@
 A responsive, high-DPI compatible color picker built with Vanilla JS and HTML5 Canvas.
 
 ## Features
-- **Wheel & Square:** Hue ring with internal Saturation/Value square.
+- **Hue wheel & SV square:** Hue ring with internal Saturation/Value square.
 - **Vertical Alpha:** Transparent to Opaque slider.
 - **RGB Sliders:** Individual channel control.
 - **Formats:** Switch between RGBA, HEX, and HSLA.
